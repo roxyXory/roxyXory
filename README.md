@@ -43,19 +43,6 @@
   <img src="https://img.shields.io/badge/KVM-101916?style=for-the-badge&logo=linux&logoColor=46edaa" alt="KVM" />
 </div>
 
-### `roxyXory@github:~$ systemctl status homelab`
-
-```text
-● homelab.service - Learning by building
-     Loaded: loaded (/etc/systemd/system/homelab.service; enabled)
-     Active: active (running)
-
-     [+] Linux & Windows administration
-     [+] Configuration and scripting practice
-     [+] Bash & PowerShell experiments
-     [+] Networking and useful services
-```
-
 ### `roxyXory@github:~$ tail -f /var/log/learning.log`
 
 ```text
@@ -78,15 +65,6 @@
 └── networking/
     └── routing, VPN & troubleshooting
 ```
-
-### `roxyXory@github:~$ ./check-modules.sh`
-
-| Module | Area | Lab status |
-|:--|:--|:--|
-| `linux-core` | Debian, Bash, services | Exploring |
-| `windows-endpoints` | Windows 11, PowerShell | Exploring |
-| `script-automation` | Bash, PowerShell, repeatable tasks | Building |
-| `network-stack` | VPN, routing, Kerberos | Learning |
 
 ### `roxyXory@github:~$ cat current_mission.txt`
 
